@@ -1,0 +1,6 @@
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
