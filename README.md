@@ -19,7 +19,7 @@ This is an interactive Streamlit web app that predicts whether a loan will be Ap
 ## Live Demo
 
 You can try the app here:  
-[https://YOUR_STREAMLIT_URL](https://applestockins-ybimhl26m2k4ysu8hy9abv.streamlit.app/)
+https://applestockins-ybimhl26m2k4ysu8hy9abv.streamlit.app/
 
 ## What this app does
 
